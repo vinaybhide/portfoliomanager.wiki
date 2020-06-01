@@ -77,7 +77,7 @@
    1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file</br>
 
    2. Mouse right click->Modify,  Modify selected script from tree. 
-      2.1. Opens a popup dialog
+      2.1. Opens a popup dialog<br>
       2.2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated
       2.3. This will also take current market price and update all current value field in Tree
    3. Mouse right click->Script Performance. 
