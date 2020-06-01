@@ -74,7 +74,8 @@
       1. Currently you can download data of three BSE stocks/scripts and Apple from NASDAQ
       2. TO DO: Add a search combo to allows search of a script and then use that script for download
 # Right click menu on Tree items
-   1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file
+   1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file</br>
+
    2. Mouse right click->Modify,  Modify selected script from tree. 
       2.1. Opens a popup dialog
       2.2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated
