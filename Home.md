@@ -28,12 +28,12 @@
       7. General description of Portfolio Manager application using alpha vantage to manage stock portfolio & do research
 
 # Features available as of 1-June-2020 in version 1.0.1
-      # File Menu
+# File Menu
    1. File->New, Clears opened portfolio, if any, and resets all parameters within the application
    2. File->Open, Opens an existing portfolio file and render data in tree
    3. File->Save, Saves current scripts in tree as portfolio to a a CSV format file
       
-      # Manage Portfolio Menu
+# Manage Portfolio Menu
    1. Manage Portfolio->Add New Script, Adds a new script to tree. 
       1.1 This will popup a dialog box
       1.2 User the search combo to find a script
@@ -52,7 +52,8 @@
    5. Manage Portfolio->Portfolio Performace
       5.1 Opens a popup dialog
       5.2 Plots a graph for all scripts showing - Performance from the date of purchase to current date
-      # Research
+      
+# Research
     1. Research->Graphs
       1.1 Opens a popup dialog
       1.2 Allows you to search for a script
@@ -61,7 +62,7 @@
       1.5 This overlaps the graphs you select, allowing you to do comparative research
       1.6 You can clear a specific graph or clear all graphs
       1.7 You can right click on any graph to select that graph
-      # Help
+# Help
    1. Help->Add Key&Data Folder,
       1. Popus a dialog
       2. Provide your AlphaVantage key
