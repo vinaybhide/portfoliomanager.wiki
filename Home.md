@@ -1,9 +1,11 @@
-# portfoliomanager to manage stocks using AlphaVantage
+# PortfolioManager to manage stocks using AlphaVantage
       1. Allows user to manage their stock portfolio
       2. Allows developers to leverage AlphaVantage to fetch real time global stock data
       3. Uses matplotlib to plot various graphs that user can use to research their stock holdings
       4. Leverages tkinter to show meu options, Tree View, right/left click operations, mouse hover operation
       5. Various show/hide techniques for plots
+# Video describing entire application functionality
+[PorfolioManager Feature Description](https://youtu.be/gwFz7sa9miU)
 # Pre-requisites for development:
       1. I developed this on Win7 using Python 3.8.2 32-bit on Win 7
       2. Make sure you have PIP (latest version I have used is 3)
@@ -74,19 +76,19 @@
       1. Currently you can download data of three BSE stocks/scripts and Apple from NASDAQ
       2. TO DO: Add a search combo to allows search of a script and then use that script for download
 # Right click menu on Tree items
-   1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file</br>
+   1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file<br>
 
    2. Mouse right click->Modify,  Modify selected script from tree. 
       2.1. Opens a popup dialog<br>
-      2.2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated
-      2.3. This will also take current market price and update all current value field in Tree
-   3. Mouse right click->Script Performance. 
-      3.1. Opens a submenu allowing you to select which graph you want to see
-      3.2. Currently following graphs are shown for the selected script
-            * Script performance: Plots datewise datewise value of the script
-            * Candlestick OHLC: plots traditional candlestick graph, shpwing datewise comparison of Open, High, Low and close prices
-            * Buy & Sell predication: Uses back testing algorithm to plot graph showing when to buy & sell
-            * Returns: For the selected period this will plot daily and cumulative returns graph
-      3.3. You can see other Tech Indicator graphs by selecting the specific one that you want to see
-            * Hover mouse on the plotted line to see the data at that point
-            * Use Right/Left click on the line to see Detail Graph, Analysis Graphs or you can clear the current graph
+      2.2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated<br>
+      2.3. This will also take current market price and update all current value field in Tree<br>
+   3. Mouse right click->Script Performance. <br>
+      3.1. Opens a submenu allowing you to select which graph you want to see<br>
+      3.2. Currently following graphs are shown for the selected script<br>
+            * Script performance: Plots datewise datewise value of the script<br>
+            * Candlestick OHLC: plots traditional candlestick graph, shpwing datewise comparison of Open, High, Low and close prices<br>
+            * Buy & Sell predication: Uses back testing algorithm to plot graph showing when to buy & sell<br>
+            * Returns: For the selected period this will plot daily and cumulative returns graph<br>
+      3.3. You can see other Tech Indicator graphs by selecting the specific one that you want to see<br>
+            * Hover mouse on the plotted line to see the data at that point<br>
+            * Use Right/Left click on the line to see Detail Graph, Analysis Graphs or you can clear the current graph<br>
