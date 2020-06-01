@@ -73,19 +73,19 @@
    3. Help->Download data (That will be used in Off-line mode)
       1. Currently you can download data of three BSE stocks/scripts and Apple from NASDAQ
       2. TO DO: Add a search combo to allows search of a script and then use that script for download
-      # Right click menu on Tree items
-    1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file
-   11. Mouse right click->Modify,  Modify selected script from tree. 
-      1. Opens a popup dialog
-      2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated
-      3. This will also take current market price and update all current value field in Tree
-   5. Mouse right click->Script Performance. 
-      1. Opens a submenu allowing you to select which graph you want to see
-      2. Currently following graphs are shown for the selected script
-            - Script performance: Plots datewise datewise value of the script
-            - Candlestick OHLC: plots traditional candlestick graph, shpwing datewise comparison of Open, High, Low and close prices
-            - Buy & Sell predication: Uses back testing algorithm to plot graph showing when to buy & sell
-            - Returns: For the selected period this will plot daily and cumulative returns graph
-      3. You can see other Tech Indicator graphs by selecting the specific one that you want to see
-            - Hover mouse on the plotted line to see the data at that opint
-            - Use Right/Left click on the line to see Detail Graph, Analysis Graphs or you can clear the current graph
+# Right click menu on Tree items
+   1. Mouse right click->Delete, Deletes the currently selected portfolio entry from tree only. Data is not deleted from opened portfolio file
+   2. Mouse right click->Modify,  Modify selected script from tree. 
+      2.1. Opens a popup dialog
+      2.2. You can change the quantity, rate, commission etc. Based on the values the cost of investment will be updated
+      2.3. This will also take current market price and update all current value field in Tree
+   3. Mouse right click->Script Performance. 
+      3.1. Opens a submenu allowing you to select which graph you want to see
+      3.2. Currently following graphs are shown for the selected script
+            * Script performance: Plots datewise datewise value of the script
+            * Candlestick OHLC: plots traditional candlestick graph, shpwing datewise comparison of Open, High, Low and close prices
+            * Buy & Sell predication: Uses back testing algorithm to plot graph showing when to buy & sell
+            * Returns: For the selected period this will plot daily and cumulative returns graph
+      3.3. You can see other Tech Indicator graphs by selecting the specific one that you want to see
+            * Hover mouse on the plotted line to see the data at that point
+            * Use Right/Left click on the line to see Detail Graph, Analysis Graphs or you can clear the current graph
